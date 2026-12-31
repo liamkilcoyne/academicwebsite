@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "apps.html",
+    "href": "apps.html",
+    "title": "Apps",
+    "section": "",
+    "text": "I have designed a web-based application to visualize data from my research using Shiny."
+  },
+  {
+    "objectID": "apps.html#sentencing-beliefs",
+    "href": "apps.html#sentencing-beliefs",
+    "title": "Apps",
+    "section": "Sentencing Beliefs",
+    "text": "Sentencing Beliefs\nI developed the Sentencing Beliefs App using data we collected through the First-Year Research Immersion (FRI) program. The app allows users to explore how beliefs relate to recommended sentence lengths, and it accompanies the research in my posters Social Inequality and Public Perceptions of Crime Reinforce Class Disparities in Sentencing and Examining Perceptions of Incarceration Through Structural Determinants and Sentencing Length."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "I am interested in racial and socioeconomic inequality and the social structures behind it, political psychology, and the intersection of public health and public policy. My research has explored how socioeconomic status, beliefs about merit and social mobility, and broader institutional structures shape individual attitudes, perceptions of fairness, and policy preferences. I am particularly interested in examining how these factors influence perspectives on criminal justice, sentencing, rehabilitation, and health equity. Ultimately, I hope to apply interdisciplinary research methods to inform evidence-based policy development, deepen our understanding of systemic inequalities, and contribute to meaningful reform of the institutions and social structures that shape health and justice."
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "I am interested in racial and socioeconomic inequality and the social structures behind it, political psychology, and the intersection of public health and public policy. My research has explored how socioeconomic status, beliefs about merit and social mobility, and broader institutional structures shape individual attitudes, perceptions of fairness, and policy preferences. I am particularly interested in examining how these factors influence perspectives on criminal justice, sentencing, rehabilitation, and health equity. Ultimately, I hope to apply interdisciplinary research methods to inform evidence-based policy development, deepen our understanding of systemic inequalities, and contribute to meaningful reform of the institutions and social structures that shape health and justice."
+  },
+  {
+    "objectID": "research.html#curriculum-vitae",
+    "href": "research.html#curriculum-vitae",
+    "title": "Research",
+    "section": "Curriculum vitae",
+    "text": "Curriculum vitae\nDownload my CV (PDF)\n\n\n\nIf the CV does not display both pages in your browser (common on phones), use the download button above."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Liam Kilcoyne",
+    "section": "",
+    "text": "Hello! My name is Liam, and I am a second-year student at Binghamton University pursuing a B.S. in Global Public Health with a minor in Political Science.\nI am passionate about advancing meaningful reforms in health policy and public policy, as well as examining the cultural factors and social structures that shape how health and broader societal issues are understood and approached. I am particularly interested in social structures, meaning the laws, policies, institutions, and economic conditions that shape the options people have, and in how these structures and broader systems influence individual opportunities, social outcomes, and access to resources.\nAs a dedicated and motivated student, I am eager to become more involved in the Binghamton University community while expanding my professional and research experience. I am particularly interested in opportunities at the intersection of health education, environmental health, and public policy, where I can apply a social-structural, systems-thinking perspective to complex societal challenges. Ultimately, I hope to contribute to initiatives and research that promote health equity, address systemic inequalities, and advance evidence-informed policy reform."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Liam Kilcoyne",
+    "section": "",
+    "text": "Hello! My name is Liam, and I am a second-year student at Binghamton University pursuing a B.S. in Global Public Health with a minor in Political Science.\nI am passionate about advancing meaningful reforms in health policy and public policy, as well as examining the cultural factors and social structures that shape how health and broader societal issues are understood and approached. I am particularly interested in social structures, meaning the laws, policies, institutions, and economic conditions that shape the options people have, and in how these structures and broader systems influence individual opportunities, social outcomes, and access to resources.\nAs a dedicated and motivated student, I am eager to become more involved in the Binghamton University community while expanding my professional and research experience. I am particularly interested in opportunities at the intersection of health education, environmental health, and public policy, where I can apply a social-structural, systems-thinking perspective to complex societal challenges. Ultimately, I hope to contribute to initiatives and research that promote health equity, address systemic inequalities, and advance evidence-informed policy reform."
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Liam Kilcoyne",
+    "section": "Research",
+    "text": "Research\nMy academic and research interests extend beyond public health into the intersection of racial and socioeconomic inequality, political psychology, and criminal justice. I have explored how beliefs about socioeconomic status attainment influence perceptions of criminal justice, particularly attitudes toward punitive versus rehabilitative approaches and judgments surrounding sentencing length. Through this research, I am interested in understanding how beliefs about merit, social mobility, and individual responsibility shape perceptions of justice and institutional decision-making. My research page describes this work in more detail, and my posters and reports page displays my posters and written reports."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Liam Kilcoyne",
+    "section": "Skills",
+    "text": "Skills\nI analyze data in R (tidyverse, psych, naniar) and communicate results with Quarto, including reproducible reports, figures, tables, and apps.\nI have experience developing and presenting academic research posters, translating research findings into clear, accessible, and visually engaging presentations. I am interested in effectively communicating research to both academic and broader audiences through data visualization, literature reviews, concise written summaries, and oral presentations."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Liam Kilcoyne",
+    "section": "Education",
+    "text": "Education\nBinghamton University\n\nB.S., Global Public Health, expected May, 2029"
+  },
+  {
+    "objectID": "posters-reports.html",
+    "href": "posters-reports.html",
+    "title": "Posters & Reports",
+    "section": "",
+    "text": "Health Justice Conference · January 2027\nThis poster will be adapted for the upcoming HJC conference in January, 2027. Open full size (PDF)\n\n\n\n\n\nFirst-Year Research Immersion (FRI) Poster Session · December 2026\nThis poster shows findings from a mixed-methods study on how beliefs about structural determinants such as community-benefit orientation, merit, chance, education, and perceived judicial bias—relate to recommended sentencing lengths and themes of culpability across defendant race and socioeconomic status. Open full size (PDF)\n\n\n\n\n\nFirst-Year Research Immersion (FRI) Poster Session · December 2025\nThis poster shows that U.S. incarceration exhibits sharp racial and ethnic disparity ratios alongside higher prevalence rates of HIV, Hepatitis C, and COVID-19 in prisons than in the general population, linking these inequities to health care, prison environments, and structural inequalities while outlining multi-domain reforms. Open full size (PDF)"
+  },
+  {
+    "objectID": "posters-reports.html#posters",
+    "href": "posters-reports.html#posters",
+    "title": "Posters & Reports",
+    "section": "",
+    "text": "Health Justice Conference · January 2027\nThis poster will be adapted for the upcoming HJC conference in January, 2027. Open full size (PDF)\n\n\n\n\n\nFirst-Year Research Immersion (FRI) Poster Session · December 2026\nThis poster shows findings from a mixed-methods study on how beliefs about structural determinants such as community-benefit orientation, merit, chance, education, and perceived judicial bias—relate to recommended sentencing lengths and themes of culpability across defendant race and socioeconomic status. Open full size (PDF)\n\n\n\n\n\nFirst-Year Research Immersion (FRI) Poster Session · December 2025\nThis poster shows that U.S. incarceration exhibits sharp racial and ethnic disparity ratios alongside higher prevalence rates of HIV, Hepatitis C, and COVID-19 in prisons than in the general population, linking these inequities to health care, prison environments, and structural inequalities while outlining multi-domain reforms. Open full size (PDF)"
+  },
+  {
+    "objectID": "posters-reports.html#reports",
+    "href": "posters-reports.html#reports",
+    "title": "Posters & Reports",
+    "section": "Reports",
+    "text": "Reports\n\nSocioeconomic Status, Beliefs About Socioeconomic Status Attainment, and Community-Benefit Orientation Toward Punishment: Quantitative public health research examining how socioeconomic beliefs and subjective social status relate to attitudes toward punishment and rehabilitation; ANTH 306: FRI Public Health Research Stream, Binghamton University (2026)."
+  }
+]
