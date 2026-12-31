@@ -1,37 +1,14 @@
 # Liam Kilcoyne — Academic portfolio
 
-A static academic portfolio converted from four Quarto documents to HTML, CSS, and vanilla JavaScript. No Quarto, Node.js, backend, or build step is required for GitHub Pages.
+Original rendered Quarto website, including its exact compiled theme, stylesheets, search index, fonts, scripts, images, and PDFs.
 
-## Publish on GitHub Pages
+## Deploy on GitHub Pages
 
-1. Create a GitHub repository. For a personal homepage, use the name `liamkilcoyne.github.io`; for a project site, any repository name is fine.
-2. Extract the ZIP and upload its contents to the root of the repository (not an extra containing directory). Keep the folder structure and include `.nojekyll`.
-3. Commit the files. In the repository's **Settings → Pages**, choose **Deploy from a branch**, set the branch to `main` and folder to `/ (root)`, then save.
-4. Once deployed, open the website address shown in the Pages settings.
+1. Extract this archive. Upload the contents (not the ZIP or its enclosing folder) to the root of your existing GitHub repository. Preserve the `site_libs/` and `files/` directory structure.
+2. Commit the upload, replacing same-named HTML and CSS files from the earlier custom-design version.
+3. Keep or create the empty `.nojekyll` file in the repository root. Retain the existing Pages source: main branch, / (root).
+4. Check Settings → Pages for the published URL after deployment. If the old layout appears, use Ctrl+F5 to refresh the cached page.
 
-## Included assets
+No Quarto build is required because these are the original rendered outputs. For future edits, render your original Quarto project again and replace the corresponding files.
 
-- `profile.jpg` — profile photo
-- `sentencing-beliefs.webp` — screenshot of the Shiny application
-- `files/cv.pdf` — curriculum vitae
-- `files/poster-1.pdf` — Health Justice Conference poster
-- `files/poster-2.pdf` — FRI sentencing poster
-- `files/poster-3.pdf` — FRI infectious disease poster
-
-All referenced local assets are included. Review the CV, files, and any respondent-level data before publishing, as GitHub Pages makes website assets publicly accessible.
-
-## Preview and edit
-
-Edit the HTML files to update the wording, and `styles.css` to change the appearance. The app and report are links to the originally supplied external Posit Connect Cloud deployments; their underlying source code is not included.
-
-For a local preview, run `python -m http.server 8000` from the extracted folder (or `py -m http.server 8000` on Windows), then open `http://localhost:8000`. You can also open `index.html` directly, but PDF previews require an HTTP server.
-
-## Repository structure
-
-- `index.html` — Home
-- `research.html` — Research and CV
-- `posters-reports.html` — Posters and reports
-- `apps.html` — Research apps
-- `styles.css` — Responsive site styling
-- `assets.js` — Missing-asset fallbacks and PDF embedding
-- `files/` — PDF assets
+Two image references were changed only to match the actual JPEG and WebP formats of the supplied files. Existing external Posit Cloud app and report links are preserved. Confirm that the CV and research screenshot are suitable for public dissemination.
